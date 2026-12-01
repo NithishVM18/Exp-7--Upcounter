@@ -20,10 +20,12 @@ else count <= count;                // holds present value
 
 ## Design / RTL Program
 
+<img width="1470" height="511" alt="Screenshot 2026-12-01 122707" src="https://github.com/user-attachments/assets/f2a38eaa-eb8e-4f85-aafe-8ae20d1db2cf" />
 
 
 ## Testbench Program
 
+<img width="1445" height="1037" alt="Screenshot 2026-12-01 122933" src="https://github.com/user-attachments/assets/2c360ef9-619a-482e-b112-64d748861652" />
 
 
 
@@ -88,28 +90,10 @@ count(next) = count + 1   (when en = 1), wrapping from 1111 to 0000
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected state transition table.
 
 ## Output
+<img width="1903" height="802" alt="Screenshot 2026-12-01 122637" src="https://github.com/user-attachments/assets/f5b3e68b-4194-4db3-a85f-c108dc07d06f" />
+<img width="1907" height="796" alt="Screenshot 2026-12-01 122550" src="https://github.com/user-attachments/assets/593f41cd-62c2-46ea-be1e-49fb29473b65" />
 
 
-
-## Viva-Voce Questions
-
-●	What is the difference between a synchronous counter and a ripple (asynchronous) counter?
-
-●	What is the modulus of this counter, and how is it related to the number of bits?
-
-●	What happens to the count value on overflow, and why is this called 'wrap-around'?
-
-●	What is the purpose of the enable (en) input, and what would happen if it were removed?
-
-●	How would you modify this design to create a down-counter?
-
-●	How would you modify this design to create an up/down counter with a direction control input?
-
-●	What is the difference between a synchronous and an asynchronous reset, and which one is used here?
-
-●	Why is a VCD file generated, and what does $dumpvars(0, tb) do?
-
-●	How would you extend this design to an 8-bit or a mod-10 (decade) counter?
 
 ## Result
 
